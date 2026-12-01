@@ -10,7 +10,7 @@
 
 - **IAL 数学**：P1–P4、FP1–FP3、M1–M3、S1–S3、D1，2016–2025 下载索引已收录的版本。
 - **IAL 物理**：Unit 1–6，2016–2025 下载索引已收录的版本。
-- **英国 Edexcel A Level 数学与 Further Mathematics**：2021–2025 已找到的卷别和对应评分 PDF。
+- **英国 Edexcel A Level 数学 / Further Mathematics**：直下索引登记 2025 年 8 份 PDF。
 - **英国 Edexcel A Level 物理**：本次直下索引未收录；不计入上述数量。
 
 > 计数按实际 PDF 文件与存档版本计算，不代表独立考试场次数；不同来源的同卷 PDF 可能重复。
